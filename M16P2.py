@@ -2,13 +2,6 @@ import tkinter as tk
 from tkinter import messagebox
 
 
-# Saves results to a text file
-def save_results(result):
-    with open("employee_bonus.txt", "a") as file:
-        file.write(result + "\n\n")
-
-
-# Calculates, displays, and saves the employee bonus
 def calculate_bonus():
     try:
         name = name_entry.get()
@@ -27,18 +20,10 @@ def calculate_bonus():
 
         result_label.config(text=result)
 
-        save_results(result)
-
-        messagebox.showinfo("Saved", "Results saved to file.")
-
     except ValueError:
         messagebox.showerror("Error", "Enter valid numbers.")
 
-    except OSError:
-        messagebox.showerror("Error", "Unable to save file.")
 
-
-# Creates the graphical user interface
 def main():
     global name_entry, salary_entry
     global rate_entry, result_label
@@ -68,5 +53,4 @@ def main():
     window.mainloop()
 
 
-# Starts the program
 main()
