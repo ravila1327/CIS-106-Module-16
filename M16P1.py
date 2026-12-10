@@ -1,8 +1,7 @@
- import tkinter as tk
+import tkinter as tk
 from tkinter import messagebox
 
 
-# Calculates and displays the employee bonus
 def calculate_bonus():
     try:
         name = name_entry.get()
@@ -25,7 +24,6 @@ def calculate_bonus():
         messagebox.showerror("Error", "Enter valid numbers.")
 
 
-# Creates the graphical user interface
 def main():
     global name_entry, salary_entry
     global rate_entry, result_label
@@ -55,5 +53,4 @@ def main():
     window.mainloop()
 
 
-# Starts the program
 main()
